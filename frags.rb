@@ -5,21 +5,21 @@
 class Frags < Formula
   desc "FRAGS CLI"
   homepage "https://github.com/fragshq/frags"
-  version "v1.0.0-rc10"
+  version "cli/v1.0.0"
   license "AGPL"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/fragshq/frags/releases/download/cli%2Fv1.0.0-rc10/frags_v1.0.0-rc10_darwin_amd64.tar.gz"
-      sha256 "caf42b56b2724a3e36dcfb9db640bebc0f3b7d084595626a1c9a94a12e268ada"
+      url "https://github.com/fragshq/frags/releases/download/cli%2Fv1.0.0/frags_v1.0.0_darwin_amd64.tar.gz"
+      sha256 "540ac019e230a685ee769aebe792c462f32114cc6dd852a4010e8ab332da0e58"
 
       define_method(:install) do
         bin.install "frags"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/fragshq/frags/releases/download/cli%2Fv1.0.0-rc10/frags_v1.0.0-rc10_darwin_arm64.tar.gz"
-      sha256 "10ed756510b483f21266032519b04e6d47f1f312bbd355ca30fcfec4ff0a38c4"
+      url "https://github.com/fragshq/frags/releases/download/cli%2Fv1.0.0/frags_v1.0.0_darwin_arm64.tar.gz"
+      sha256 "ebd0d24b694805bc09f2e1ffe2a9656e1571549004e8c225755e940371ef46f8"
 
       define_method(:install) do
         bin.install "frags"
@@ -29,15 +29,15 @@ class Frags < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fragshq/frags/releases/download/cli%2Fv1.0.0-rc10/frags_v1.0.0-rc10_linux_amd64.tar.gz"
-      sha256 "2931b4e18cc2b3425a5fe00cd1644847a7a6fedd9473ce69170f74aaabe36439"
+      url "https://github.com/fragshq/frags/releases/download/cli%2Fv1.0.0/frags_v1.0.0_linux_amd64.tar.gz"
+      sha256 "42be6e3f8a4bb567e83be4eefc3836f7dd43889d2a66c6b178ca088c65e9022b"
       define_method(:install) do
         bin.install "frags"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fragshq/frags/releases/download/cli%2Fv1.0.0-rc10/frags_v1.0.0-rc10_linux_arm64.tar.gz"
-      sha256 "0675dbdb804cf5f3b5fd74a2dc7cf9816a834149e8031a2564f5278d6b5a3196"
+      url "https://github.com/fragshq/frags/releases/download/cli%2Fv1.0.0/frags_v1.0.0_linux_arm64.tar.gz"
+      sha256 "b0fe6149d1ed28f7d1d952cc805aee19c39ef7d43e08767bd0bc620719c85159"
       define_method(:install) do
         bin.install "frags"
       end
