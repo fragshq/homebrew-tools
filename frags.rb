@@ -5,7 +5,7 @@
 class Frags < Formula
   desc "FRAGS CLI"
   homepage "https://github.com/fragshq/frags"
-  version "cli/v1.1.0"
+  version "v1.1.0"
   license "AGPL"
 
   on_macos do
